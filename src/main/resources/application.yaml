@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: a2a-client
+  ai:
+    model:
+      embedding: openai
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      chat:
+        model: gpt-4o
+      embedding:
+        model: ${app.embedding.openai.model-name:text-embedding-3-small}
+    vectorstore:
+      chroma:
+        initialize-schema: true
+remote:
+  agents:
+    urls:
+      - http://localhost:8086/payment-agent/a2a/
+      - http://localhost:8084/flight-search-agent/a2a/
+
+server:
+  port: 8087
+  servlet:
+    context-path: /a2a-client
