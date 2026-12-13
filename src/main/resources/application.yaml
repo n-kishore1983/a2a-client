@@ -18,6 +18,7 @@ remote:
     urls:
       - http://localhost:8086/payment-agent/a2a/
       - http://localhost:8084/flight-search-agent/a2a/
+      - http://localhost:8085/car-search-agent/a2a/
 
 server:
   port: 8087

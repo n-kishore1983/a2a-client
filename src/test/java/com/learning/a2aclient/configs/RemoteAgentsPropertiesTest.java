@@ -25,7 +25,8 @@ class RemoteAgentsPropertiesTest {
                 .run(context -> assertThat(context.getBean(RemoteAgentsProperties.class).urls())
                         .containsExactly(
                                 "http://localhost:8086/payment-agent/a2a/",
-                                "http://localhost:8084/flight-search-agent/a2a/"));
+                                "http://localhost:8084/flight-search-agent/a2a/",
+                                "http://localhost:8085/car-search-agent/a2a/"));
     }
 
     @Configuration(proxyBeanMethods = false)
