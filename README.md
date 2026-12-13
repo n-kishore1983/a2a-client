@@ -14,6 +14,7 @@ flowchart LR
     Chat <-->|Prompt and tool calls| OpenAI[OpenAI]
     Chat <-->|sendMessage tool| Connections[Remote Agent Connections]
     Connections <-->|A2A JSON-RPC| Flight[Flight Search Agent]
+    Connections <-->|A2A JSON-RPC| Car[Car Search Agent]
     Connections <-->|A2A JSON-RPC| Payment[Payment Agent]
 ```
 
@@ -26,6 +27,8 @@ text in its response.
 
 - **Flight Search Agent**: handles flight-search requests.
   Configured at `http://localhost:8084/flight-search-agent/a2a/`.
+- **Car Search Agent**: handles rental car search requests.
+  Configured at `http://localhost:8085/car-search-agent/a2a/`.
 - **Payment Agent**: handles payment-related requests.
   Configured at `http://localhost:8086/payment-agent/a2a/`.
 
